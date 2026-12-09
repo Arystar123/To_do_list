@@ -1,0 +1,118 @@
+*,
+*:before,
+*:after {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #20002c, #cbb4d4);
+}
+.container {
+  width: 40%;
+  min-width: 450px;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  top: 50%;
+  left: 50%;
+  padding: 30px 40px;
+}
+H2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 5px 15px;
+  font-family: Poppins, Helvetica, sans-serif;
+  background-color: #6a3380;
+  color: #ffffff;
+  border-radius: 5px;
+}
+#newtask {
+  position: relative;
+  background-color: #ffffff;
+  padding: 30px 20px;
+  border-radius: 5px;
+  box-shadow: 0 15px 30px rgb(0, 0, 0, 0.3);
+}
+#newtask input {
+  width: 70%;
+  height: 45px;
+  font-family: Helvetica;
+  font-size: 15px;
+  border: 2px solid #d1d3d4;
+  padding: 12px;
+  color: #111111;
+  font-weight: 500;
+  position: relative;
+  border-radius: 5px;
+}
+#newtask input:focus {
+  outline: none;
+  border-color: #20002c;
+}
+#newtask button {
+  position: relative;
+  float: right;
+  width: 20%;
+  height: 45px;
+  border-radius: 5px;
+  font-family: helvetica, sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  background-color: #6a3380;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3 ease;
+}
+#newtask button:hover {
+  background-color: #8e44ad;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+#tasks {
+  background-color: #ffffff;
+  padding: 30px 20px;
+  margin-top: 60px;
+  border-radius: 10px;
+  box-shadow: 0 15px 30px rgb(0, 0, 0, 0.3);
+  width: 100%;
+  position: relative;
+}
+.task {
+  background-color: #ffffff;
+  height: 50px;
+  padding: 5px 10px;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid #d1d3d4;
+  cursor: pointer;
+}
+
+.task button:hover {
+  background-color: #e74c3c;
+  transform: scale(1.1);
+}
+.task span {
+  font-family: helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+}
+.task button {
+  background-color: #6a3380;
+  color: #ffffff;
+  height: 100%;
+  width: 40px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  transition: all 0.3s ease;
+}
+.completed {
+  text-decoration: line-through;
+}
